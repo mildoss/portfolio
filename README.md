@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfolio | Vladislav Maslo
 
-## Getting Started
+This is my personal portfolio website, built to showcase my technical skills, full-stack projects, and professional background.
 
-First, run the development server:
+## 🚀 Built With
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+*   **Framework**: [Next.js](https://nextjs.org/) 
+*   **Language**: [TypeScript](https://www.typescriptlang.org/)
+*   **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+*   **UI Components**: [Shadcn UI](https://ui.shadcn.com/)
+*   **Animations**: [Framer Motion](https://www.framer.com/motion/)
+*   **Internationalization**: Custom i18n implementation
+
+## 🏗 Key Features
+
+*   **Modern Architecture**: Clean separation of concerns with dedicated `sections`, `ui`, and `icons` components[cite: 1, 2, 3].
+*   **Responsive & Dynamic**: Built with a mobile-first approach, featuring smooth scroll animations and an interactive "project detail" sheet[cite: 3].
+*   **Multi-language Support**: Seamless switching between English and Russian with automatic routing[cite: 1, 2, 3].
+*   **Professional Stack**: Demonstrates proficiency in a wide range of technologies, including NestJS, Kafka, PostgreSQL, and AI integrations[cite: 3].
+
+## 📂 Project Structure
+
+```text
+src/
+├── app/              # App Router with i18n routing
+├── components/       # Reusable components (UI, Sections, Icons)
+├── dictionaries/     # JSON files for multi-language content
+├── lib/              # Utility functions and i18n logic
+└── middleware.ts     # Automatic language redirection
+
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+🚀 Getting Started
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+    git clone [https://github.com/mildoss/portfolio.git](https://github.com/mildoss/portfolio.git)
+    cd portfolio
+    npm install
+    npm run dev
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Created by Vladislav Maslo
