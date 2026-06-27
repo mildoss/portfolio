@@ -26,7 +26,7 @@ src/
 ├── components/       # Reusable components (UI, Sections, Icons)
 ├── dictionaries/     # JSON files for multi-language content
 ├── lib/              # Utility functions and i18n logic
-└── middleware.ts     # Automatic language redirection
+└── proxy.ts     # Automatic language redirection
 
 ```
 
@@ -39,3 +39,4 @@ src/
 
 
 Created by Vladislav Maslo
+Last updated 27.06.26
