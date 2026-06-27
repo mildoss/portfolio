@@ -33,7 +33,7 @@
           "Обработка платежей (Stripe + Kafka)",
           "Хранение медиа файлов в Cloudinary"
         ],
-        "stack": ["Next.js", "NestJS", "Fastify", "Kafka", "Socket.io", "PostgreSQL", "Cloudinary"],
+        "stack": ["Next.js", "Tailwind CSS", "Shadcn", "React Hook Form", "Zod","NestJS", "Fastify", "Kafka", "Socket.io", "PostgreSQL", "Cloudinary"],
         "githubLink": "https://github.com/mildoss/skillsync-frontend",
         "demoLink": "https://skillsync-frontend-liart.vercel.app"
       },
@@ -47,7 +47,7 @@
           "Система отзывов к товарам",
           "JWT авторизация (Single token)"
         ],
-        "stack": ["Next.js", "React Hook Form", "NestJS", "Prisma", "PostgreSQL", "Cloudinary"],
+        "stack": ["Next.js", "Tailwind CSS", "Shadcn", "React Hook Form", "Zod","NestJS", "Prisma", "PostgreSQL", "Cloudinary"],
         "githubLink": "https://github.com/mildoss/volt-front",
         "demoLink": "https://volt-front-one.vercel.app"
       },
@@ -61,7 +61,7 @@
           "Система добавления в друзья и личные сообщения",
           "Деплой на Vercel, загрузка фото в Cloudinary"
         ],
-        "stack": ["Next.js 16", "Supabase", "Tailwind CSS", "Cloudinary"],
+        "stack": ["Next.js", "Supabase", "Tailwind CSS", "Cloudinary"],
         "githubLink": "https://github.com/mildoss/postly",
         "demoLink": "https://postly-psi.vercel.app"
       }
