@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import "./globals.css";
+import "../globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import {ReactNode} from "react";
+import { Header } from "@/components/Header";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -15,19 +16,23 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Vladyslav Maslo | Portfolio",
+  title: "Vladislav Maslo | Portfolio",
   description: "Frontend Developer Portfolio",
 };
 
-export default function RootLayout({
- children,
- }: Readonly<{
- children: ReactNode;
+export default async function RootLayout({
+  children,
+  params,
+  }: Readonly<{
+  children: ReactNode;
+  params: Promise<{ lang: string }>;
 }>) {
+  const { lang } = await params;
+
   return (
     <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      lang={lang}
+      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased scroll-smooth`}
       suppressHydrationWarning
     >
     <body className="min-h-full flex flex-col">
@@ -37,7 +42,10 @@ export default function RootLayout({
       enableSystem
       disableTransitionOnChange
     >
-      {children}
+      <Header lang={lang} />
+      <main className="flex-1 flex flex-col">
+        {children}
+      </main>
     </ThemeProvider>
     </body>
     </html>
