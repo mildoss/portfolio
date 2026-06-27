@@ -1,0 +1,86 @@
+{
+  "hero": {
+    "greeting": "Hi, I'm Vladislav Maslo",
+    "role": "Frontend Developer",
+    "description": "I build fast, interactive, and scalable web applications. Deep understanding of backend architectures allows me to create seamless full-stack solutions.",
+    "projectsBtn": "View Projects",
+    "contactBtn": "Contact Me"
+  },
+
+  "techStack": {
+    "title": "Tech Stack",
+    "frontend": "Frontend",
+    "backend": "Backend & Architecture",
+    "tools": "Tools & Integrations"
+  },
+
+  "projects": {
+    "title": "Featured Projects",
+    "viewCode": "Code",
+    "viewDemo": "Demo",
+    "readMore": "Details",
+    "aboutProject": "About the project",
+    "keyFeatures": "Key features",
+    "techStackTitle": "Tech stack",
+    "list": [
+      {
+        "title": "SkillSync | Job Board",
+        "description": "Microservice-based job search platform. Features real-time chats, Stripe integration, and AI-powered tools.",
+        "fullDescription": "A complex microservices architecture divided into Frontend, Auth Service, Main, Payment, and AI. Implemented dual-token JWT authentication (Access/Refresh). The payment service integrates Stripe and communicates via Kafka. A dedicated AI microservice handles requests from the main backend. Deployed on Vercel (Frontend) and Render (Backend).",
+        "features": [
+          "Real-time messaging (WebSockets in Main service)",
+          "AI: cover letter generation, candidate match % analysis, vacancy text generation",
+          "Payment processing (Stripe + Kafka)",
+          "Media storage via Cloudinary"
+        ],
+        "stack": ["Next.js", "NestJS", "Fastify", "Kafka", "Socket.io", "PostgreSQL", "Cloudinary"],
+        "githubLink": "https://github.com/mildoss/skillsync-frontend",
+        "demoLink": "https://skillsync-frontend-liart.vercel.app"
+      },
+      {
+        "title": "Volt | E-commerce",
+        "description": "Full-stack electronics store with an admin dashboard. Includes product management, cart, and mocked checkout.",
+        "fullDescription": "A classic Frontend + Backend monolithic setup. Implemented core e-commerce functionality: product catalog, shopping cart, reviews, and product management. Uses single-token JWT authentication. Product images are uploaded to Cloudinary. Deployed on Vercel and Render.",
+        "features": [
+          "Custom admin dashboard for content management",
+          "Shopping cart and mocked checkout process",
+          "Product review system",
+          "JWT Authentication (Single token)"
+        ],
+        "stack": ["Next.js", "React Hook Form", "NestJS", "Prisma", "PostgreSQL", "Cloudinary"],
+        "githubLink": "https://github.com/mildoss/volt-front",
+        "demoLink": "https://volt-front-one.vercel.app"
+      },
+      {
+        "title": "Postly | Social Network",
+        "description": "A social platform built with Next.js and Supabase. Features personal profiles, a public feed, and chats.",
+        "fullDescription": "Project focused on integrating Backend-as-a-Service. Supabase enabled rapid development of core logic: user profiles, a friend system, a global news feed, and chat functionality.",
+        "features": [
+          "Authentication and Database via Supabase",
+          "Global news feed and personal profiles",
+          "Friend system and direct messaging",
+          "Deployed on Vercel, media in Cloudinary"
+        ],
+        "stack": ["Next.js 16", "Supabase", "Tailwind CSS", "Cloudinary"],
+        "githubLink": "https://github.com/mildoss/postly",
+        "demoLink": "https://postly-psi.vercel.app"
+      }
+    ]
+  },
+
+  "education": {
+    "title": "Education & Certifications",
+    "university": "National University Odessa Polytechnic",
+    "degree": "Bachelor's degree, Computer Science",
+    "duration": "2023 — 2027",
+    "status": "4th-year student",
+    "certTitle": "Certifications",
+    "certName": "NVIDIA Deep Learning Institute",
+    "certDesc": "Building Agentic AI Applications with LLMs",
+    "viewCert": "View Certificate"
+  },
+
+  "footer": {
+    "rights": "All rights reserved."
+  }
+}

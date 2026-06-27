@@ -1,0 +1,86 @@
+{
+  "hero": {
+    "greeting": "Привет, я Владислав Масло",
+    "role": "Frontend Разработчик",
+    "description": "Создаю плавные и интерактивные пользовательские интерфейсы. Глубоко понимаю архитектуру серверной части, что позволяет мне эффективно интегрировать сложные API.",
+    "projectsBtn": "Мои проекты",
+    "contactBtn": "Связаться"
+  },
+
+  "techStack": {
+    "title": "Стек технологий",
+    "frontend": "Фронтенд",
+    "backend": "Бэкенд и Архитектура",
+    "tools": "Инструменты и Интеграции"
+  },
+
+  "projects": {
+    "title": "Мои проекты",
+    "viewCode": "Код",
+    "viewDemo": "Демо",
+    "readMore": "Подробнее",
+    "aboutProject": "О проекте",
+    "keyFeatures": "Ключевые фичи",
+    "techStackTitle": "Стек технологий",
+    "list": [
+      {
+        "title": "SkillSync | Job Board",
+        "description": "Микросервисная платформа для поиска работы. Real-time чаты, интеграция Stripe и AI-фичи для работы с кандидатами и вакансиями.",
+        "fullDescription": "Сложный проект с микросервисной архитектурой, разделенный на Frontend, Auth Service, Main, Payment и AI. Реализована надежная система авторизации (Access/Refresh токены). Сервис оплаты интегрирован со Stripe, события передаются через брокер Kafka. Выделенный AI-микросервис обрабатывает запросы от основного бэкенда. Деплой: Vercel (Frontend) и Render (Backend).",
+        "features": [
+          "Real-time чат (WebSockets в Main-сервисе)",
+          "AI: генерация cover letter, анализ совместимости (match %), генерация текста вакансии",
+          "Обработка платежей (Stripe + Kafka)",
+          "Хранение медиа файлов в Cloudinary"
+        ],
+        "stack": ["Next.js", "NestJS", "Fastify", "Kafka", "Socket.io", "PostgreSQL", "Cloudinary"],
+        "githubLink": "https://github.com/mildoss/skillsync-frontend",
+        "demoLink": "https://skillsync-frontend-liart.vercel.app"
+      },
+      {
+        "title": "Volt | E-commerce",
+        "description": "Full-stack интернет-магазин с панелью администратора. Управление товарами, корзина и моковое оформление заказов.",
+        "fullDescription": "Классическая монолитная связка Frontend + Backend. Реализован функционал интернет-магазина: каталог, корзина, добавление и удаление товаров, система отзывов. Настроена однотокеновая JWT-авторизация. Изображения товаров загружаются в Cloudinary. Задеплоено на Vercel и Render.",
+        "features": [
+          "Кастомная панель администратора для управления контентом",
+          "Корзина и процесс оформления заказа (Mock)",
+          "Система отзывов к товарам",
+          "JWT авторизация (Single token)"
+        ],
+        "stack": ["Next.js", "React Hook Form", "NestJS", "Prisma", "PostgreSQL", "Cloudinary"],
+        "githubLink": "https://github.com/mildoss/volt-front",
+        "demoLink": "https://volt-front-one.vercel.app"
+      },
+      {
+        "title": "Postly | Социальная сеть",
+        "description": "Социальная платформа на базе Next.js и Supabase. Функционал включает личные профили, общую ленту новостей и чаты.",
+        "fullDescription": "Проект с фокусом на интеграцию Backend-as-a-Service. Использование Supabase позволило быстро развернуть всю необходимую логику: личные профили пользователей, систему друзей, общую новостную ленту и чаты.",
+        "features": [
+          "Аутентификация и работа с БД через Supabase",
+          "Глобальная лента постов и личные профили",
+          "Система добавления в друзья и личные сообщения",
+          "Деплой на Vercel, загрузка фото в Cloudinary"
+        ],
+        "stack": ["Next.js 16", "Supabase", "Tailwind CSS", "Cloudinary"],
+        "githubLink": "https://github.com/mildoss/postly",
+        "demoLink": "https://postly-psi.vercel.app"
+      }
+    ]
+  },
+
+  "education": {
+    "title": "Образование и Сертификаты",
+    "university": "Национальный университет «Одесская политехника»",
+    "degree": "Бакалавр, Компьютерные науки",
+    "duration": "2023 — 2027",
+    "status": "Студент 4-го курса",
+    "certTitle": "Сертификации",
+    "certName": "NVIDIA Deep Learning Institute",
+    "certDesc": "Building Agentic AI Applications with LLMs",
+    "viewCert": "Посмотреть сертификат"
+  },
+
+  "footer": {
+    "rights": "Все права защищены."
+  }
+}
